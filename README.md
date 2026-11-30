@@ -31,6 +31,7 @@ Every episode has a colour PDF of illustrated notes (summary, diagrams, code, qu
 | 23 | [The for Loop](23-the-for-loop/README.md)<br><sub>Three parts, one line</sub> | [PDF](23-the-for-loop/23-the-for-loop.pdf) | [code](23-the-for-loop/code) |
 | 24 | [The do while Loop](24-the-do-while-loop/README.md)<br><sub>Do first, check later</sub> | [PDF](24-the-do-while-loop/24-the-do-while-loop.pdf) | [code](24-the-do-while-loop/code) |
 | 25 | [break and continue](25-break-and-continue/README.md)<br><sub>Stop the loop, or skip a round</sub> | [PDF](25-break-and-continue/25-break-and-continue.pdf) | [code](25-break-and-continue/code) |
+| 26 | [Nested Loops in C](26-nested-loops-in-c/README.md)<br><sub>Find Every Prime from 100 to 200</sub> | [PDF](26-nested-loops-in-c/26-nested-loops-in-c.pdf) | [code](26-nested-loops-in-c/code) |
 
 ## Using the code
 

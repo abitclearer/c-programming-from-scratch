@@ -33,6 +33,7 @@ Every episode has a colour PDF of illustrated notes (summary, diagrams, code, qu
 | 25 | [break and continue](25-break-and-continue/README.md)<br><sub>Stop the loop, or skip a round</sub> | [PDF](25-break-and-continue/25-break-and-continue.pdf) | [code](25-break-and-continue/code) |
 | 26 | [Nested Loops in C](26-nested-loops-in-c/README.md)<br><sub>Find Every Prime from 100 to 200</sub> | [PDF](26-nested-loops-in-c/26-nested-loops-in-c.pdf) | [code](26-nested-loops-in-c/code) |
 | 27 | [goto in C](27-goto-in-c/README.md)<br><sub>Jump to a Label, and When Not To</sub> | [PDF](27-goto-in-c/27-goto-in-c.pdf) | [code](27-goto-in-c/code) |
+| 28 | [Number Guessing Game in C](28-number-guessing-game-in-c/README.md)<br><sub>rand, srand and time</sub> | [PDF](28-number-guessing-game-in-c/28-number-guessing-game-in-c.pdf) | [code](28-number-guessing-game-in-c/code) |
 
 ## Using the code
 

@@ -34,6 +34,7 @@ Every episode has a colour PDF of illustrated notes (summary, diagrams, code, qu
 | 26 | [Nested Loops in C](26-nested-loops-in-c/README.md)<br><sub>Find Every Prime from 100 to 200</sub> | [PDF](26-nested-loops-in-c/26-nested-loops-in-c.pdf) | [code](26-nested-loops-in-c/code) |
 | 27 | [goto in C](27-goto-in-c/README.md)<br><sub>Jump to a Label, and When Not To</sub> | [PDF](27-goto-in-c/27-goto-in-c.pdf) | [code](27-goto-in-c/code) |
 | 28 | [Number Guessing Game in C](28-number-guessing-game-in-c/README.md)<br><sub>rand, srand and time</sub> | [PDF](28-number-guessing-game-in-c/28-number-guessing-game-in-c.pdf) | [code](28-number-guessing-game-in-c/code) |
+| 29 | [Arrays in C](29-arrays-in-c/README.md)<br><sub>create, initialize, and char arrays</sub> | [PDF](29-arrays-in-c/29-arrays-in-c.pdf) | [code](29-arrays-in-c/code) |
 
 ## Using the code
 
